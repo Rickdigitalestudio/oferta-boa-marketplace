@@ -1,14 +1,23 @@
-# Oferta Boa Marketplace
+# Oferta Boa Marketplace — Site 3D 360° com scroll
 
-Conceito/modelo de demonstração de marketplace de ofertas (roxo/lima), criado pelo **Estúdio Rick Digital — Sites que Vendem**.
+Marketplace 3D 360° com produtos, categorias, cupões, combos, carrinho e finalização pelo WhatsApp.
 
-- Busca, filtros por categoria e ordenação (preço/desconto)
-- Contagem regressiva até à meia-noite, cupões demo copiáveis/aplicáveis
-- Carrinho funcional com quantidades, total e checkout por WhatsApp
-- Produtos em SVG/CSS, sem imagens externas; tilt 3D e reveal com `prefers-reduced-motion`
+🔗 **Ao vivo:** https://rickdigitalestudio.github.io/oferta-boa-marketplace/
 
-Produtos, preços, descontos e cupões são dados de demonstração — nenhuma oferta real é prometida.
+## Experiência 3D
 
-Domínio previsto: https://rickdigitalestudio.github.io/oferta-boa-marketplace/
-Portfólio: https://rickdigitalestudio.github.io/profissional-rickdutra/
-WhatsApp: (11) 98942-6415
+- Diorama low-poly em corte (Three.js/WebGL) em tela cheia atrás do conteúdo
+- Câmera guiada pelo scroll: cada seção tem seu ângulo, rolando para cima reverte
+- Arraste para girar 360° com inércia · role para explorar
+- Hotspots numerados, pontinhos de navegação, barra de progresso e Tour 3D
+- Painéis bem opacos e legíveis no celular (mobile-first)
+- Conteúdo, preços e contatos reais do site original preservados
+
+## Tecnologia
+
+HTML, CSS e JavaScript em arquivo único, Three.js via CDN, publicado no GitHub Pages.
+
+---
+
+Feito pelo **Estúdio Rick Digital — Sites que Vendem**
+📲 WhatsApp: (11) 98942-6415
